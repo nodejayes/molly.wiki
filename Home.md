@@ -1,5 +1,9 @@
 # Molly User Documentation
 
+## Requirements
+
+Molly works only with a MongoDb Replica Set so before you can use Molly you have to Setup one.
+
 | Feature               | Usage           |
 |-----------------------|-----------------|
 | First Steps           | [Simple Usage](https://github.com/nodejayes/molly/wiki/Simple-Usage) |
