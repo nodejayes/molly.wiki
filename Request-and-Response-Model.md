@@ -1,1 +1,48 @@
+Each CRUD request is always a POST request. The URL always determines what is done and with which model it is done. The body of the request is a JSON object, whatever is equipped with a params property. The params property contains either the object to be created or a filter that filters the results of Read. params can also contain an Id + Update Set to modify the object or just the Id to delete it.
+
+Lets say we want to CRUD a User so our URL was:
+
+R => /read/User
+U => /update/User
+D => /delete/User
+
+Create 
+Url: /create/User
+
+Request Body
+```javascript
+{
+    "params": {
+        "name": "John",
+        "password": "d88807c3c0af47d4b2379262a513b441",
+        "age": 25
+    }
+}
+```
+
+Response Body
+```javascript
+{
+    "data":[{
+        "_id":"5ba749ff4d8ca93738ad8522",
+        "name":"John",
+        "password":"d88807c3c0af47d4b2379262a513b441",
+        "age":25
+   }],
+   "errors":null
+}
+```
+
+Read
+```javascript
+```
+
+Update
+```javascript
+```
+
+Delete
+```javascript
+```
+
 [Back to Index](https://github.com/nodejayes/molly/wiki)
