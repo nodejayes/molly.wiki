@@ -2,7 +2,8 @@
 
 | Feature               | Usage           |
 |-----------------------|-----------------|
-| Configure Server      | comming soon... |
+| First Steps           | [Simple Usage](https://github.com/nodejayes/molly/wiki/Simple-Usage) |
+| Configure             | comming soon... |
 | Model Definition      | comming soon... |
 | Extend Classes        | comming soon... |
 | Operations            | comming soon... |
