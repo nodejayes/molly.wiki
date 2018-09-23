@@ -91,9 +91,7 @@ Request Body
 ```javascript
 {
     "params": {
-        "name": "John",
-        "password": "d88807c3c0af47d4b2379262a513b441",
-        "age": 25
+        "id": "5ba749ff4d8ca93738ad8522"
     }
 }
 ```
@@ -101,13 +99,8 @@ Request Body
 Response Body
 ```javascript
 {
-    "data":[{
-        "_id":"5ba749ff4d8ca93738ad8522",
-        "name":"John",
-        "password":"d88807c3c0af47d4b2379262a513b441",
-        "age":25
-   }],
-   "errors":null
+    "data":true,
+    "errors":null
 }
 ```
 
