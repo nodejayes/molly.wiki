@@ -6,7 +6,7 @@
 | Configure             | [Server Configuration](https://github.com/nodejayes/molly/wiki/Server-Configuration) |
 | Model Definition      | [Definition of Model](https://github.com/nodejayes/molly/wiki/Definition-of-Model) |
 | Operations            | [Using Operations](https://github.com/nodejayes/molly/wiki/Using-Operations) |
-| Swagger Documentation | comming soon... |
+| Swagger Documentation | [Generate Swagger Documentation](https://github.com/nodejayes/molly/wiki/Generate-Swagger-Documentation) |
 | Websocket Usage       | comming soon... |
 | JSON Schema Support   | comming soon... |
 | Transactions          | comming soon... |
