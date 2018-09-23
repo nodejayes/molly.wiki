@@ -19,4 +19,10 @@
 
 cwd = Current Working Directory
 
+## Attention
+
+### models
+
+The Array of the Models is only to Execute the Decorators so that the Model Definitions was added to Molly. When you not declare it only the Models You use before start the Server was available in Molly.
+
 [Back to Index](https://github.com/nodejayes/molly/wiki)
