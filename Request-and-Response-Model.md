@@ -59,12 +59,56 @@ Response Body
 }
 ```
 
-Update
+## Update
+
+Url: /update/User
+
+Request Body
 ```javascript
+{
+    "params": {
+        "id": "5ba749ff4d8ca93738ad8522",
+        "updateSet": {
+            "name": "David"
+        }
+    }
+}
 ```
 
-Delete
+Response Body
 ```javascript
+{
+    "data":true,
+    "errors":null
+}
+```
+
+## Delete
+
+Url: /delete/User
+
+Request Body
+```javascript
+{
+    "params": {
+        "name": "John",
+        "password": "d88807c3c0af47d4b2379262a513b441",
+        "age": 25
+    }
+}
+```
+
+Response Body
+```javascript
+{
+    "data":[{
+        "_id":"5ba749ff4d8ca93738ad8522",
+        "name":"John",
+        "password":"d88807c3c0af47d4b2379262a513b441",
+        "age":25
+   }],
+   "errors":null
+}
 ```
 
 [Back to Index](https://github.com/nodejayes/molly/wiki)
