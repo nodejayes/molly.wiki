@@ -7,6 +7,6 @@
 | Model Definition      | [Definition of Model](https://github.com/nodejayes/molly/wiki/Definition-of-Model) |
 | Operations            | [Using Operations](https://github.com/nodejayes/molly/wiki/Using-Operations) |
 | Swagger Documentation | [Generate Swagger Documentation](https://github.com/nodejayes/molly/wiki/Generate-Swagger-Documentation) |
-| Websocket Usage       | comming soon... |
+| Websocket Usage       | [Using Websockets](https://github.com/nodejayes/molly/wiki/Using-Websockets) |
 | JSON Schema Support   | comming soon... |
 | Transactions          | comming soon... |
