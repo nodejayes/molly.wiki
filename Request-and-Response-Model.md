@@ -104,4 +104,26 @@ Response Body
 }
 ```
 
+## Errors
+When we do something that ends in a Error, for Example delete a User with an invalid ObjectId, we get the Error in the Response. In this Case the data in the Response is always null.
+
+URL: /delete/User
+
+Request Body
+```javascript
+{
+    "params": {
+        "id": "xyz"
+    }
+}
+```
+
+Response Body
+```javascript
+{
+    "data":null,
+    "errors":"child \"id\" fails because [\"id\" length must be at least 24 characters long]"
+}
+```
+
 [Back to Index](https://github.com/nodejayes/molly/wiki)
