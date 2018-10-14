@@ -2,7 +2,10 @@
 
 ## Requirements
 
-Molly works only with a MongoDb Replica Set so before you can use Molly you have to Setup one.
+Molly works only with a MongoDb Replica Set so before you can use Molly you have to Setup one. The next thing is to use the Node Types so install these packages in your Project to have full Types Support:
+
+* @types/node
+* @types/joi
 
 | Feature               | Usage           |
 |-----------------------|-----------------|
