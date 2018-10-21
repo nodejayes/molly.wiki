@@ -44,7 +44,9 @@ There are 2 different types of links, one to one and one to many. These two link
 ```javascript
 @collection({
   allow: 'CUD',
-  lookup: [new MongoLookup('', '', '', JoinType.ONEMANY)]
+  lookup: [
+    new MongoLookup('BankAccount', 'accounts', '_id', JoinType.ONEMANY)
+  ]
 })
 export class User {
   @validation({type:BaseTypes.mongoDbObjectId.default(null)})
