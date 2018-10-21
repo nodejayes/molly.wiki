@@ -63,10 +63,11 @@ Response Body
 
 The RESTRICTIONS Property is to set some Options for the Filter. The follow Options are available:
 
-| Option | Description                           | Example           |
-|--------|---------------------------------------|-------------------|
-| limit  | limit the Result                      | {"limit": 5}      |
-| skip   | skip the first Datasets of the Reuslt | {"skip": 5}       |
+| Option | Description                           | Example                      |
+|--------|---------------------------------------|------------------------------|
+| limit  | limit the Result                      | {"limit": 5}                 |
+| skip   | skip the first Datasets of the Reuslt | {"skip": 5}                  |
+| sort   | sort the Result by Properties         | {"sort": {_id: 1, name: -1}} |
 
 ## Update
 
