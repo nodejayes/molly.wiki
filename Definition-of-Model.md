@@ -1,4 +1,4 @@
-## Festlegen einer Collection
+## Specifying a Collection
 
 A collection can always be only one class or an inherited class. To do this, the class must be provided with an @collection decorator.
 
