@@ -41,6 +41,8 @@ Several objects can be linked together. Each object is stored in its own collect
 
 There are 2 different types of links, one to one and one to many. These two link types can be selected using the Enumeration JoinType.
 
+User Model:
+
 ```javascript
 @collection({
   allow: 'CUD',
@@ -58,6 +60,26 @@ export class User {
   @validation({type:BaseTypes.email})
   email: string;
   accounts: BankAccount[];
+}
+```
+
+BankAccount Model:
+
+```javascript
+@collection({
+  allow: 'CUD',
+  lookup: [
+    new MongoLookup('User', 'owner', '_id', JoinType.ONEONE)
+  ]
+})
+export class BankAccount {
+  @validation({type:BaseTypes.mongoDbObjectId})
+  _id?: string;
+  @validation({type:BaseTypes.stringDefaultLength})
+  accountNumber: string;
+  @validation({type:BaseTypes.stringDefaultLength})
+  title: string;
+  owner: User;
 }
 ```
 
