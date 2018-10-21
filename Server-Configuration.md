@@ -16,6 +16,9 @@
 | documentationPort |          |         | Port Number where the Documentation was running                 |
 | packageFolder     |          | cwd     | Path to current Package                                         |
 | authentication    |          |         | a Function that returns true or false for Custom Authentication |
+| corsOrigin        |          | address | set the CORS Origin Addresses                                   |
+| corsHeaders       |          |         | set the CORS Headers to allow                                   |
+| corsCredentials   |          | false   | set the CORS Credentials                                        |
 
 cwd = Current Working Directory
 
