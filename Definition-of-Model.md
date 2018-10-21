@@ -39,6 +39,8 @@ Several objects can be linked together. Each object is stored in its own collect
 * foreignField => Propertyname of the other object to which you want to link.
 * JoinType => relationship type
 
+There are 2 different types of links, one to one and one to many. These two link types can be selected using the Enumeration JoinType.
+
 ```javascript
 @collection({
   allow: 'CUD',
