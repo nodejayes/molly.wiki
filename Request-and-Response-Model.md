@@ -59,6 +59,15 @@ Response Body
 }
 ```
 
+### RESTRICTIONS
+
+The RESTRICTIONS Property is to set some Options for the Filter. The follow Options are available:
+
+| Option | Description                           | Example           |
+|--------|---------------------------------------|-------------------|
+| limit  | limit the Result                      | {"limit": 5}      |
+| skip   | skip the first Datasets of the Reuslt | {"skip": 5}       |
+
 ## Update
 
 Url: /update/User
