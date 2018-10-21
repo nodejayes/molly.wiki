@@ -4,6 +4,8 @@ Lets say we want to CRUD a User...
 
 ## Create
 
+It is only possible to create one object per request at a time. To create several objects, please use the Route transaction. The object to be created is always transferred as params without the ID. After successful creation, the same object comes back with the created ID. Before the object is persisted, it is validated.
+
 Url: /create/User
 
 Request Body
@@ -31,6 +33,8 @@ Response Body
 ```
 
 ## Read
+
+For reading objects a valid MongoDb filter must be used as params. There is a special feature, the property RESTRICTIONS. This property is used to influence the result of the query e.g. with a limit. The result is always a list of objects. A validation is also carried out here. 
 
 URL: /read/User
 
@@ -71,6 +75,8 @@ The RESTRICTIONS Property is to set some Options for the Filter. The follow Opti
 
 ## Update
 
+The same applies for updating as for creating the data, only one data record can be updated at a time. The update model consists of the ID of the object to be updated and an update set containing the updates.
+
 Url: /update/User
 
 Request Body
@@ -96,6 +102,8 @@ Response Body
 ## Delete
 
 Url: /delete/User
+
+When deleting a record, the same applies as when creating or updating, that you can only delete one record per request. For this only the ID of the record has to be passed. The result is an error or the value true.
 
 Request Body
 ```javascript
